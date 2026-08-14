@@ -101,6 +101,22 @@ html {
     padding: 1.25rem 0;
 }
 
+.social-icon {
+    list-style: none;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.social-wrep {
+    padding: 0;
+    margin: 0;
+    text-align: right;
+}
+
+.social-icon .icon-link {
+    color: var(--bg-color);
+    margin-right: 0.9375rem;
+}
 
 .navbar-nav .top-link {
     color: var(--main-color) !important;
@@ -893,8 +909,8 @@ ul {
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    padding-top:9.375rem;
-    padding-bottom:9.375rem;
+    padding-top: 9.375rem;
+    padding-bottom: 9.375rem;
     position: relative;
 }
 
@@ -1141,7 +1157,8 @@ ul {
     .contact-form {
         padding: 1.25rem;
     }
-    .copyright_row{
+
+    .copyright_row {
         text-align: center;
     }
 }
